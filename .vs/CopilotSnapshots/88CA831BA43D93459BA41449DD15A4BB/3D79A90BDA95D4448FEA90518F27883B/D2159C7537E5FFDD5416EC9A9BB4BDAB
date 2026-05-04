@@ -1,0 +1,129 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+namespace actividadu4
+{
+    public partial class Asistencias : System.Web.UI.Page
+    {
+        
+        actividadu4Entities db = new actividadu4Entities();
+
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (!IsPostBack)
+            {
+                LlenarCombos();
+                CargarGrid();
+                txtFecha.Text = DateTime.Now.ToString("yyyy-MM-dd");
+            }
+        }
+
+        private void LlenarCombos()
+        {
+            
+            var lista = db.alumno_materia_docente.Select(x => new {
+                id = x.id_registro,
+                Nombre = x.alumnos.nombre + " " + x.alumnos.apellidos + " - " + x.materias.nombre_corto
+            }).ToList();
+
+            ddlRegistro.DataSource = lista;
+            ddlRegistro.DataValueField = "id";
+            ddlRegistro.DataTextField = "Nombre";
+            ddlRegistro.DataBind();
+        }
+
+        private void CargarGrid(int? idFiltro = null)
+        {
+            // Usamos una consulta protegida contra nulos
+            var query = db.Asistencias.Select(a => new {
+                a.id_asistencia,
+                // Si la relación existe, arma el nombre; si no, pone "Sin datos"
+                AlumnoMateria = a.alumno_materia_docente != null ?
+                                a.alumno_materia_docente.alumnos.nombre + " " + a.alumno_materia_docente.alumnos.apellidos + " (" + a.alumno_materia_docente.materias.nombre_corto + ")" :
+                                "Sin asignar",
+                a.fecha,
+                a.estatus,
+                a.id_registro
+            });
+
+            if (idFiltro.HasValue)
+                query = query.Where(x => x.id_registro == idFiltro);
+
+            gvAsistencias.DataSource = query.ToList();
+            gvAsistencias.DataBind();
+        }
+
+        protected void btnGuardar_Click(object sender, EventArgs e)
+        {
+            try
+            {
+               
+                var nuevaAsis = new actividadu4.Asistencias();
+
+                
+                nuevaAsis.id_registro = int.Parse(ddlRegistro.SelectedValue);
+                nuevaAsis.fecha = DateTime.Parse(txtFecha.Text);
+                nuevaAsis.estatus = ddlEstatus.SelectedValue;
+
+                
+                db.Asistencias.Add(nuevaAsis);
+                db.SaveChanges();
+
+               
+                CargarGrid();
+                Response.Write("<script>alert('¡Asistencia guardada con éxito!');</script>");
+            }
+            catch (Exception ex)
+            {
+                
+                string errorMsg = ex.InnerException != null ? ex.InnerException.Message : ex.Message;
+                Response.Write("<script>alert('Error al guardar: " + errorMsg.Replace("'", "") + "');</script>");
+            }
+        }
+
+        protected void gvAsistencias_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (gvAsistencias.SelectedIndex >= 0)
+            {
+                int id = (int)gvAsistencias.SelectedDataKey.Value;
+                var reg = db.Asistencias.Find(id);
+                if (reg != null)
+                {
+                    ddlRegistro.SelectedValue = reg.id_registro.ToString();
+                    txtFecha.Text = reg.fecha.ToString("yyyy-MM-dd");
+                    ddlEstatus.SelectedValue = reg.estatus;
+                }
+            }
+        }
+
+      
+        protected void btnFiltrar_Click(object sender, EventArgs e) => CargarGrid(int.Parse(ddlRegistro.SelectedValue));
+
+        protected void btnEliminar_Click(object sender, EventArgs e)
+        {
+            if (gvAsistencias.SelectedIndex < 0) return;
+            int id = (int)gvAsistencias.SelectedDataKey.Value;
+            var reg = db.Asistencias.Find(id);
+            if (reg != null) { db.Asistencias.Remove(reg); db.SaveChanges(); CargarGrid(); }
+        }
+
+        protected void btnActualizar_Click(object sender, EventArgs e)
+        {
+            if (gvAsistencias.SelectedIndex < 0) return;
+            int id = (int)gvAsistencias.SelectedDataKey.Value;
+            var reg = db.Asistencias.Find(id);
+            if (reg != null)
+            {
+                reg.id_registro = int.Parse(ddlRegistro.SelectedValue);
+                reg.fecha = DateTime.Parse(txtFecha.Text);
+                reg.estatus = ddlEstatus.SelectedValue;
+                db.SaveChanges();
+                CargarGrid();
+            }
+        }
+    }
+}

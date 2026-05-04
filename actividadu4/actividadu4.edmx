@@ -1,0 +1,440 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="actividadu4Model.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="alumno_materia_docente">
+          <Key>
+            <PropertyRef Name="id_registro" />
+          </Key>
+          <Property Name="id_registro" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="id_alumno" Type="int" Nullable="false" />
+          <Property Name="id_materia" Type="int" Nullable="false" />
+          <Property Name="id_docente" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="alumnos">
+          <Key>
+            <PropertyRef Name="id_alumno" />
+          </Key>
+          <Property Name="id_alumno" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="numero_control" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="nombre" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="apellidos" Type="varchar" MaxLength="80" Nullable="false" />
+          <Property Name="edad" Type="int" />
+          <Property Name="telefono" Type="varchar" MaxLength="15" />
+          <Property Name="correo" Type="varchar" MaxLength="100" />
+          <Property Name="domicilio" Type="varchar(max)" />
+          <Property Name="fecha_registro" Type="datetime" />
+        </EntityType>
+        <EntityType Name="Asistencias">
+          <Key>
+            <PropertyRef Name="id_asistencia" />
+          </Key>
+          <Property Name="id_asistencia" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="id_registro" Type="int" Nullable="false" />
+          <Property Name="fecha" Type="date" Nullable="false" />
+          <Property Name="estatus" Type="varchar" MaxLength="20" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Calificaciones">
+          <Key>
+            <PropertyRef Name="id_calificacion" />
+          </Key>
+          <Property Name="id_calificacion" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="id_registro" Type="int" Nullable="false" />
+          <Property Name="unidad1" Type="decimal" Precision="5" Scale="2" Nullable="false" />
+          <Property Name="unidad2" Type="decimal" Precision="5" Scale="2" Nullable="false" />
+          <Property Name="unidad3" Type="decimal" Precision="5" Scale="2" Nullable="false" />
+          <Property Name="unidad4" Type="decimal" Precision="5" Scale="2" Nullable="false" />
+          <Property Name="promedio" Type="decimal" Precision="5" Scale="2" />
+          <Property Name="estatus" Type="varchar" MaxLength="20" />
+        </EntityType>
+        <EntityType Name="docentes">
+          <Key>
+            <PropertyRef Name="id_docente" />
+          </Key>
+          <Property Name="id_docente" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="nombre" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="apellidos" Type="varchar" MaxLength="80" Nullable="false" />
+        </EntityType>
+        <EntityType Name="materias">
+          <Key>
+            <PropertyRef Name="id_materia" />
+          </Key>
+          <Property Name="id_materia" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="clave" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="nombre_corto" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="nombre_completo" Type="varchar" MaxLength="100" Nullable="false" />
+        </EntityType>
+        <Association Name="FK_alumno">
+          <End Role="alumnos" Type="Self.alumnos" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="alumnos">
+              <PropertyRef Name="id_alumno" />
+            </Principal>
+            <Dependent Role="alumno_materia_docente">
+              <PropertyRef Name="id_alumno" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_asistencia_registro">
+          <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="Asistencias" Type="Self.Asistencias" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="alumno_materia_docente">
+              <PropertyRef Name="id_registro" />
+            </Principal>
+            <Dependent Role="Asistencias">
+              <PropertyRef Name="id_registro" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_calificacion_registro">
+          <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="Calificaciones" Type="Self.Calificaciones" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="alumno_materia_docente">
+              <PropertyRef Name="id_registro" />
+            </Principal>
+            <Dependent Role="Calificaciones">
+              <PropertyRef Name="id_registro" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_docente">
+          <End Role="docentes" Type="Self.docentes" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="docentes">
+              <PropertyRef Name="id_docente" />
+            </Principal>
+            <Dependent Role="alumno_materia_docente">
+              <PropertyRef Name="id_docente" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_materia">
+          <End Role="materias" Type="Self.materias" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="materias">
+              <PropertyRef Name="id_materia" />
+            </Principal>
+            <Dependent Role="alumno_materia_docente">
+              <PropertyRef Name="id_materia" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="actividadu4ModelStoreContainer">
+          <EntitySet Name="alumno_materia_docente" EntityType="Self.alumno_materia_docente" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="alumnos" EntityType="Self.alumnos" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Asistencias" EntityType="Self.Asistencias" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Calificaciones" EntityType="Self.Calificaciones" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="docentes" EntityType="Self.docentes" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="materias" EntityType="Self.materias" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK_alumno" Association="Self.FK_alumno">
+            <End Role="alumnos" EntitySet="alumnos" />
+            <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+          </AssociationSet>
+          <AssociationSet Name="FK_asistencia_registro" Association="Self.FK_asistencia_registro">
+            <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+            <End Role="Asistencias" EntitySet="Asistencias" />
+          </AssociationSet>
+          <AssociationSet Name="FK_calificacion_registro" Association="Self.FK_calificacion_registro">
+            <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+            <End Role="Calificaciones" EntitySet="Calificaciones" />
+          </AssociationSet>
+          <AssociationSet Name="FK_docente" Association="Self.FK_docente">
+            <End Role="docentes" EntitySet="docentes" />
+            <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+          </AssociationSet>
+          <AssociationSet Name="FK_materia" Association="Self.FK_materia">
+            <End Role="materias" EntitySet="materias" />
+            <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="actividadu4Model" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="alumno_materia_docente">
+          <Key>
+            <PropertyRef Name="id_registro" />
+          </Key>
+          <Property Name="id_registro" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="id_alumno" Type="Int32" Nullable="false" />
+          <Property Name="id_materia" Type="Int32" Nullable="false" />
+          <Property Name="id_docente" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="alumnos" Relationship="Self.FK_alumno" FromRole="alumno_materia_docente" ToRole="alumnos" />
+          <NavigationProperty Name="Asistencias" Relationship="Self.FK_asistencia_registro" FromRole="alumno_materia_docente" ToRole="Asistencias" />
+          <NavigationProperty Name="Calificaciones" Relationship="Self.FK_calificacion_registro" FromRole="alumno_materia_docente" ToRole="Calificaciones" />
+          <NavigationProperty Name="docentes" Relationship="Self.FK_docente" FromRole="alumno_materia_docente" ToRole="docentes" />
+          <NavigationProperty Name="materias" Relationship="Self.FK_materia" FromRole="alumno_materia_docente" ToRole="materias" />
+        </EntityType>
+        <EntityType Name="alumnos">
+          <Key>
+            <PropertyRef Name="id_alumno" />
+          </Key>
+          <Property Name="id_alumno" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="numero_control" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="nombre" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="apellidos" Type="String" MaxLength="80" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="edad" Type="Int32" />
+          <Property Name="telefono" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="correo" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="domicilio" Type="String" MaxLength="Max" FixedLength="false" Unicode="false" />
+          <Property Name="fecha_registro" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="alumno_materia_docente" Relationship="Self.FK_alumno" FromRole="alumnos" ToRole="alumno_materia_docente" />
+        </EntityType>
+        <EntityType Name="Asistencias">
+          <Key>
+            <PropertyRef Name="id_asistencia" />
+          </Key>
+          <Property Name="id_asistencia" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="id_registro" Type="Int32" Nullable="false" />
+          <Property Name="fecha" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="estatus" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <NavigationProperty Name="alumno_materia_docente" Relationship="Self.FK_asistencia_registro" FromRole="Asistencias" ToRole="alumno_materia_docente" />
+        </EntityType>
+        <EntityType Name="Calificaciones">
+          <Key>
+            <PropertyRef Name="id_calificacion" />
+          </Key>
+          <Property Name="id_calificacion" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="id_registro" Type="Int32" Nullable="false" />
+          <Property Name="unidad1" Type="Decimal" Precision="5" Scale="2" Nullable="false" />
+          <Property Name="unidad2" Type="Decimal" Precision="5" Scale="2" Nullable="false" />
+          <Property Name="unidad3" Type="Decimal" Precision="5" Scale="2" Nullable="false" />
+          <Property Name="unidad4" Type="Decimal" Precision="5" Scale="2" Nullable="false" />
+          <Property Name="promedio" Type="Decimal" Precision="5" Scale="2" />
+          <Property Name="estatus" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="alumno_materia_docente" Relationship="Self.FK_calificacion_registro" FromRole="Calificaciones" ToRole="alumno_materia_docente" />
+        </EntityType>
+        <EntityType Name="docentes">
+          <Key>
+            <PropertyRef Name="id_docente" />
+          </Key>
+          <Property Name="id_docente" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="nombre" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="apellidos" Type="String" MaxLength="80" FixedLength="false" Unicode="false" Nullable="false" />
+          <NavigationProperty Name="alumno_materia_docente" Relationship="Self.FK_docente" FromRole="docentes" ToRole="alumno_materia_docente" />
+        </EntityType>
+        <EntityType Name="materias">
+          <Key>
+            <PropertyRef Name="id_materia" />
+          </Key>
+          <Property Name="id_materia" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="clave" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="nombre_corto" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="nombre_completo" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+          <NavigationProperty Name="alumno_materia_docente" Relationship="Self.FK_materia" FromRole="materias" ToRole="alumno_materia_docente" />
+        </EntityType>
+        <Association Name="FK_alumno">
+          <End Role="alumnos" Type="Self.alumnos" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="alumnos">
+              <PropertyRef Name="id_alumno" />
+            </Principal>
+            <Dependent Role="alumno_materia_docente">
+              <PropertyRef Name="id_alumno" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_asistencia_registro">
+          <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="Asistencias" Type="Self.Asistencias" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="alumno_materia_docente">
+              <PropertyRef Name="id_registro" />
+            </Principal>
+            <Dependent Role="Asistencias">
+              <PropertyRef Name="id_registro" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_calificacion_registro">
+          <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="Calificaciones" Type="Self.Calificaciones" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="alumno_materia_docente">
+              <PropertyRef Name="id_registro" />
+            </Principal>
+            <Dependent Role="Calificaciones">
+              <PropertyRef Name="id_registro" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_docente">
+          <End Role="docentes" Type="Self.docentes" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="docentes">
+              <PropertyRef Name="id_docente" />
+            </Principal>
+            <Dependent Role="alumno_materia_docente">
+              <PropertyRef Name="id_docente" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_materia">
+          <End Role="materias" Type="Self.materias" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="materias">
+              <PropertyRef Name="id_materia" />
+            </Principal>
+            <Dependent Role="alumno_materia_docente">
+              <PropertyRef Name="id_materia" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="actividadu4Entities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="alumno_materia_docente" EntityType="Self.alumno_materia_docente" />
+          <EntitySet Name="alumnos" EntityType="Self.alumnos" />
+          <EntitySet Name="Asistencias" EntityType="Self.Asistencias" />
+          <EntitySet Name="Calificaciones" EntityType="Self.Calificaciones" />
+          <EntitySet Name="docentes" EntityType="Self.docentes" />
+          <EntitySet Name="materias" EntityType="Self.materias" />
+          <AssociationSet Name="FK_alumno" Association="Self.FK_alumno">
+            <End Role="alumnos" EntitySet="alumnos" />
+            <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+          </AssociationSet>
+          <AssociationSet Name="FK_asistencia_registro" Association="Self.FK_asistencia_registro">
+            <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+            <End Role="Asistencias" EntitySet="Asistencias" />
+          </AssociationSet>
+          <AssociationSet Name="FK_calificacion_registro" Association="Self.FK_calificacion_registro">
+            <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+            <End Role="Calificaciones" EntitySet="Calificaciones" />
+          </AssociationSet>
+          <AssociationSet Name="FK_docente" Association="Self.FK_docente">
+            <End Role="docentes" EntitySet="docentes" />
+            <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+          </AssociationSet>
+          <AssociationSet Name="FK_materia" Association="Self.FK_materia">
+            <End Role="materias" EntitySet="materias" />
+            <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="actividadu4ModelStoreContainer" CdmEntityContainer="actividadu4Entities">
+          <EntitySetMapping Name="alumno_materia_docente">
+            <EntityTypeMapping TypeName="actividadu4Model.alumno_materia_docente">
+              <MappingFragment StoreEntitySet="alumno_materia_docente">
+                <ScalarProperty Name="id_registro" ColumnName="id_registro" />
+                <ScalarProperty Name="id_alumno" ColumnName="id_alumno" />
+                <ScalarProperty Name="id_materia" ColumnName="id_materia" />
+                <ScalarProperty Name="id_docente" ColumnName="id_docente" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="alumnos">
+            <EntityTypeMapping TypeName="actividadu4Model.alumnos">
+              <MappingFragment StoreEntitySet="alumnos">
+                <ScalarProperty Name="id_alumno" ColumnName="id_alumno" />
+                <ScalarProperty Name="numero_control" ColumnName="numero_control" />
+                <ScalarProperty Name="nombre" ColumnName="nombre" />
+                <ScalarProperty Name="apellidos" ColumnName="apellidos" />
+                <ScalarProperty Name="edad" ColumnName="edad" />
+                <ScalarProperty Name="telefono" ColumnName="telefono" />
+                <ScalarProperty Name="correo" ColumnName="correo" />
+                <ScalarProperty Name="domicilio" ColumnName="domicilio" />
+                <ScalarProperty Name="fecha_registro" ColumnName="fecha_registro" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Asistencias">
+            <EntityTypeMapping TypeName="actividadu4Model.Asistencias">
+              <MappingFragment StoreEntitySet="Asistencias">
+                <ScalarProperty Name="id_asistencia" ColumnName="id_asistencia" />
+                <ScalarProperty Name="id_registro" ColumnName="id_registro" />
+                <ScalarProperty Name="fecha" ColumnName="fecha" />
+                <ScalarProperty Name="estatus" ColumnName="estatus" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Calificaciones">
+            <EntityTypeMapping TypeName="actividadu4Model.Calificaciones">
+              <MappingFragment StoreEntitySet="Calificaciones">
+                <ScalarProperty Name="id_calificacion" ColumnName="id_calificacion" />
+                <ScalarProperty Name="id_registro" ColumnName="id_registro" />
+                <ScalarProperty Name="unidad1" ColumnName="unidad1" />
+                <ScalarProperty Name="unidad2" ColumnName="unidad2" />
+                <ScalarProperty Name="unidad3" ColumnName="unidad3" />
+                <ScalarProperty Name="unidad4" ColumnName="unidad4" />
+                <ScalarProperty Name="promedio" ColumnName="promedio" />
+                <ScalarProperty Name="estatus" ColumnName="estatus" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="docentes">
+            <EntityTypeMapping TypeName="actividadu4Model.docentes">
+              <MappingFragment StoreEntitySet="docentes">
+                <ScalarProperty Name="id_docente" ColumnName="id_docente" />
+                <ScalarProperty Name="nombre" ColumnName="nombre" />
+                <ScalarProperty Name="apellidos" ColumnName="apellidos" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="materias">
+            <EntityTypeMapping TypeName="actividadu4Model.materias">
+              <MappingFragment StoreEntitySet="materias">
+                <ScalarProperty Name="id_materia" ColumnName="id_materia" />
+                <ScalarProperty Name="clave" ColumnName="clave" />
+                <ScalarProperty Name="nombre_corto" ColumnName="nombre_corto" />
+                <ScalarProperty Name="nombre_completo" ColumnName="nombre_completo" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="true" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="Ninguno" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

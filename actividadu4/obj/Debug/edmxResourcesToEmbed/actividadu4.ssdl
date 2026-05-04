@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="actividadu4Model.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="alumno_materia_docente">
+    <Key>
+      <PropertyRef Name="id_registro" />
+    </Key>
+    <Property Name="id_registro" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="id_alumno" Type="int" Nullable="false" />
+    <Property Name="id_materia" Type="int" Nullable="false" />
+    <Property Name="id_docente" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="alumnos">
+    <Key>
+      <PropertyRef Name="id_alumno" />
+    </Key>
+    <Property Name="id_alumno" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="numero_control" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="nombre" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="apellidos" Type="varchar" MaxLength="80" Nullable="false" />
+    <Property Name="edad" Type="int" />
+    <Property Name="telefono" Type="varchar" MaxLength="15" />
+    <Property Name="correo" Type="varchar" MaxLength="100" />
+    <Property Name="domicilio" Type="varchar(max)" />
+    <Property Name="fecha_registro" Type="datetime" />
+  </EntityType>
+  <EntityType Name="Asistencias">
+    <Key>
+      <PropertyRef Name="id_asistencia" />
+    </Key>
+    <Property Name="id_asistencia" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="id_registro" Type="int" Nullable="false" />
+    <Property Name="fecha" Type="date" Nullable="false" />
+    <Property Name="estatus" Type="varchar" MaxLength="20" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Calificaciones">
+    <Key>
+      <PropertyRef Name="id_calificacion" />
+    </Key>
+    <Property Name="id_calificacion" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="id_registro" Type="int" Nullable="false" />
+    <Property Name="unidad1" Type="decimal" Precision="5" Scale="2" Nullable="false" />
+    <Property Name="unidad2" Type="decimal" Precision="5" Scale="2" Nullable="false" />
+    <Property Name="unidad3" Type="decimal" Precision="5" Scale="2" Nullable="false" />
+    <Property Name="unidad4" Type="decimal" Precision="5" Scale="2" Nullable="false" />
+    <Property Name="promedio" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="estatus" Type="varchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="docentes">
+    <Key>
+      <PropertyRef Name="id_docente" />
+    </Key>
+    <Property Name="id_docente" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="nombre" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="apellidos" Type="varchar" MaxLength="80" Nullable="false" />
+  </EntityType>
+  <EntityType Name="materias">
+    <Key>
+      <PropertyRef Name="id_materia" />
+    </Key>
+    <Property Name="id_materia" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="clave" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="nombre_corto" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="nombre_completo" Type="varchar" MaxLength="100" Nullable="false" />
+  </EntityType>
+  <Association Name="FK_alumno">
+    <End Role="alumnos" Type="Self.alumnos" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="alumnos">
+        <PropertyRef Name="id_alumno" />
+      </Principal>
+      <Dependent Role="alumno_materia_docente">
+        <PropertyRef Name="id_alumno" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_asistencia_registro">
+    <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="Asistencias" Type="Self.Asistencias" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="alumno_materia_docente">
+        <PropertyRef Name="id_registro" />
+      </Principal>
+      <Dependent Role="Asistencias">
+        <PropertyRef Name="id_registro" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_calificacion_registro">
+    <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="Calificaciones" Type="Self.Calificaciones" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="alumno_materia_docente">
+        <PropertyRef Name="id_registro" />
+      </Principal>
+      <Dependent Role="Calificaciones">
+        <PropertyRef Name="id_registro" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_docente">
+    <End Role="docentes" Type="Self.docentes" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="docentes">
+        <PropertyRef Name="id_docente" />
+      </Principal>
+      <Dependent Role="alumno_materia_docente">
+        <PropertyRef Name="id_docente" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_materia">
+    <End Role="materias" Type="Self.materias" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="alumno_materia_docente" Type="Self.alumno_materia_docente" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="materias">
+        <PropertyRef Name="id_materia" />
+      </Principal>
+      <Dependent Role="alumno_materia_docente">
+        <PropertyRef Name="id_materia" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="actividadu4ModelStoreContainer">
+    <EntitySet Name="alumno_materia_docente" EntityType="Self.alumno_materia_docente" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="alumnos" EntityType="Self.alumnos" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Asistencias" EntityType="Self.Asistencias" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Calificaciones" EntityType="Self.Calificaciones" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="docentes" EntityType="Self.docentes" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="materias" EntityType="Self.materias" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_alumno" Association="Self.FK_alumno">
+      <End Role="alumnos" EntitySet="alumnos" />
+      <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+    </AssociationSet>
+    <AssociationSet Name="FK_asistencia_registro" Association="Self.FK_asistencia_registro">
+      <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+      <End Role="Asistencias" EntitySet="Asistencias" />
+    </AssociationSet>
+    <AssociationSet Name="FK_calificacion_registro" Association="Self.FK_calificacion_registro">
+      <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+      <End Role="Calificaciones" EntitySet="Calificaciones" />
+    </AssociationSet>
+    <AssociationSet Name="FK_docente" Association="Self.FK_docente">
+      <End Role="docentes" EntitySet="docentes" />
+      <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+    </AssociationSet>
+    <AssociationSet Name="FK_materia" Association="Self.FK_materia">
+      <End Role="materias" EntitySet="materias" />
+      <End Role="alumno_materia_docente" EntitySet="alumno_materia_docente" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

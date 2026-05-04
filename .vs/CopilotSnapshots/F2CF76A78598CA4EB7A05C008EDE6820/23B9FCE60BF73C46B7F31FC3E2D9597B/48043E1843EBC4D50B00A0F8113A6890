@@ -1,0 +1,60 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+namespace actividadu4
+{
+    public partial class About : Page
+    {
+        actividadu4Entities db = new actividadu4Entities();
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (!IsPostBack)
+            {
+                CargarMaterias();
+            }
+        }
+
+        protected void CargarMaterias()
+        {
+            var lista = db.materias.ToList();
+            gvMaterias.DataSource = lista;
+            gvMaterias.DataBind();
+        }
+
+        protected void btnGuardar_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                materias mat = new materias();
+
+                mat.clave = txtClave.Text;
+                mat.nombre_corto = txtNombreCorto.Text;
+                mat.nombre_completo = txtNombreCompleto.Text;
+
+                db.materias.Add(mat);
+                db.SaveChanges();
+
+                //  Limpiar();
+                CargarMaterias();
+            }
+            catch (Exception ex)
+            {
+                Response.Write("<script>alert('Error: " + ex.Message + "');</script>");
+            }
+        }
+
+        protected void btnActualizar_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        protected void btnEliminar_Click(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

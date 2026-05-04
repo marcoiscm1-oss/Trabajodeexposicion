@@ -1,0 +1,3 @@
+Will open: actividadu4\Asistencias.aspx.cs
+actividadu4\Asistencias.cs
+actividadu4\Asistencias.aspx.designer.cs

@@ -1,0 +1,434 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|c:\\users\\marco trejo\\source\\repos\\actividadu4\\actividadu4\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\calificaciones.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\calificaciones.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\calificaciones.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\calificaciones.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\asistencias.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\asistencias.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\asistencias.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\asistencias.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\contact.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\contact.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\calificaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\calificaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\cargas_academicas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\cargas_academicas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\actividadu4.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\actividadu4.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\actividadu4.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\actividadu4.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\actividadu4.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\actividadu4.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\cargas_academicas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\cargas_academicas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\content\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\content\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\alumnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\alumnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\actividadu4.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\actividadu4.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\workspace\\analysis_notes.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:workspace\\analysis_notes.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\workspace\\open_files_list.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:workspace\\open_files_list.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\asistencias.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\asistencias.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\calificaciones.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8363CF90-A7F2-4C3B-BBB3-382EA5C36490}|actividadu4\\actividadu4.csproj|solutionrelative:actividadu4\\calificaciones.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "About.aspx",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\About.aspx",
+              "RelativeDocumentMoniker": "actividadu4\\About.aspx",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\About.aspx",
+              "RelativeToolTip": "actividadu4\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-17T01:00:53.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "analysis_notes.txt",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\workspace\\analysis_notes.txt",
+              "RelativeDocumentMoniker": "workspace\\analysis_notes.txt",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\workspace\\analysis_notes.txt",
+              "RelativeToolTip": "workspace\\analysis_notes.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAACWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-22T15:11:47.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "open_files_list.txt",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\workspace\\open_files_list.txt",
+              "RelativeDocumentMoniker": "workspace\\open_files_list.txt",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\workspace\\open_files_list.txt",
+              "RelativeToolTip": "workspace\\open_files_list.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-22T15:11:52.608Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Calificaciones.aspx",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Calificaciones.aspx",
+              "RelativeDocumentMoniker": "actividadu4\\Calificaciones.aspx",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Calificaciones.aspx",
+              "RelativeToolTip": "actividadu4\\Calificaciones.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-18T22:01:59.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Contact.aspx",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Contact.aspx",
+              "RelativeDocumentMoniker": "actividadu4\\Contact.aspx",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Contact.aspx",
+              "RelativeToolTip": "actividadu4\\Contact.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-17T01:35:05.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Contact.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Contact.aspx.cs",
+              "RelativeDocumentMoniker": "actividadu4\\Contact.aspx.cs",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Contact.aspx.cs",
+              "RelativeToolTip": "actividadu4\\Contact.aspx.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswCwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T01:35:24.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Calificaciones.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Calificaciones.aspx.cs",
+              "RelativeDocumentMoniker": "actividadu4\\Calificaciones.aspx.cs",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Calificaciones.aspx.cs",
+              "RelativeToolTip": "actividadu4\\Calificaciones.aspx.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAAKUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:12:11.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "actividadu4.Context.tt",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\actividadu4.Context.tt",
+              "RelativeDocumentMoniker": "actividadu4\\actividadu4.Context.tt",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\actividadu4.Context.tt",
+              "RelativeToolTip": "actividadu4\\actividadu4.Context.tt",
+              "ViewState": "AgIAAMgCAAAAAAAAAAAqwNMCAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-23T03:45:13.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "About.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\About.aspx.cs",
+              "RelativeDocumentMoniker": "actividadu4\\About.aspx.cs",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\About.aspx.cs",
+              "RelativeToolTip": "actividadu4\\About.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T01:03:04.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Asistencias.aspx",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Asistencias.aspx",
+              "RelativeDocumentMoniker": "actividadu4\\Asistencias.aspx",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Asistencias.aspx",
+              "RelativeToolTip": "actividadu4\\Asistencias.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-19T17:20:54.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Asistencias.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Asistencias.aspx.cs",
+              "RelativeDocumentMoniker": "actividadu4\\Asistencias.aspx.cs",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Asistencias.aspx.cs",
+              "RelativeToolTip": "actividadu4\\Asistencias.aspx.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAADwv3UAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T00:15:21.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "actividadu4.Context.cs",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\actividadu4.Context.cs",
+              "RelativeDocumentMoniker": "actividadu4\\actividadu4.Context.cs",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\actividadu4.Context.cs",
+              "RelativeToolTip": "actividadu4\\actividadu4.Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T03:45:04.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Calificaciones.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Calificaciones.aspx.designer.cs",
+              "RelativeDocumentMoniker": "actividadu4\\Calificaciones.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Calificaciones.aspx.designer.cs",
+              "RelativeToolTip": "actividadu4\\Calificaciones.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T15:05:47.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Calificaciones.cs",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Calificaciones.cs",
+              "RelativeDocumentMoniker": "actividadu4\\Calificaciones.cs",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Calificaciones.cs",
+              "RelativeToolTip": "actividadu4\\Calificaciones.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T15:10:12.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "actividadu4.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\actividadu4.edmx",
+              "RelativeDocumentMoniker": "actividadu4\\actividadu4.edmx",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\actividadu4.edmx [Diagram1]",
+              "RelativeToolTip": "actividadu4\\actividadu4.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-04-17T00:58:44.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cargas_Academicas.aspx",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Cargas_Academicas.aspx",
+              "RelativeDocumentMoniker": "actividadu4\\Cargas_Academicas.aspx",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Cargas_Academicas.aspx",
+              "RelativeToolTip": "actividadu4\\Cargas_Academicas.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-17T03:06:37.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Cargas_Academicas.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Cargas_Academicas.aspx.cs",
+              "RelativeDocumentMoniker": "actividadu4\\Cargas_Academicas.aspx.cs",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Cargas_Academicas.aspx.cs",
+              "RelativeToolTip": "actividadu4\\Cargas_Academicas.aspx.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAAG0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T03:16:23.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Asistencias.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Asistencias.aspx.designer.cs",
+              "RelativeDocumentMoniker": "actividadu4\\Asistencias.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Asistencias.aspx.designer.cs",
+              "RelativeToolTip": "actividadu4\\Asistencias.aspx.designer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIBQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T15:18:40.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Web.config",
+              "RelativeDocumentMoniker": "actividadu4\\Web.config",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Web.config",
+              "RelativeToolTip": "actividadu4\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-23T00:08:16.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "actividadu4\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Default.aspx.cs",
+              "RelativeToolTip": "actividadu4\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T01:16:06.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Site.Master",
+              "RelativeDocumentMoniker": "actividadu4\\Site.Master",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Site.Master",
+              "RelativeToolTip": "actividadu4\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-17T02:56:22.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Default.aspx",
+              "RelativeDocumentMoniker": "actividadu4\\Default.aspx",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Default.aspx",
+              "RelativeToolTip": "actividadu4\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-17T01:15:03.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Content\\bootstrap.css",
+              "RelativeDocumentMoniker": "actividadu4\\Content\\bootstrap.css",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\Content\\bootstrap.css",
+              "RelativeToolTip": "actividadu4\\Content\\bootstrap.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-18T22:16:53.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "alumnos.cs",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\alumnos.cs",
+              "RelativeDocumentMoniker": "actividadu4\\alumnos.cs",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\alumnos.cs",
+              "RelativeToolTip": "actividadu4\\alumnos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:27:15.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "actividadu4.tt",
+              "DocumentMoniker": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\actividadu4.tt",
+              "RelativeDocumentMoniker": "actividadu4\\actividadu4.tt",
+              "ToolTip": "C:\\Users\\Marco Trejo\\source\\repos\\actividadu4\\actividadu4\\actividadu4.tt",
+              "RelativeToolTip": "actividadu4\\actividadu4.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-17T01:09:42.771Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

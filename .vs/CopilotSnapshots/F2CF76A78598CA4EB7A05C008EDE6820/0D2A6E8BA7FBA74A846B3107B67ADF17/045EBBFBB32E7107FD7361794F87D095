@@ -1,0 +1,56 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+namespace actividadu4
+{
+
+    public partial class Contact : Page
+    {
+        actividadu4Entities db = new actividadu4Entities();
+        protected void Page_Load(object sender, EventArgs e)
+        {
+
+        }
+        protected void CargarDocentes()
+        {
+            var lista = db.docentes.ToList();
+            gvDocentes.DataSource = lista;
+            gvDocentes.DataBind();
+        }
+        protected void btnActualizar_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        protected void btnGuardar_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                docentes mat = new docentes();
+
+                mat.nombre = txtNombre.Text;
+                mat.apellidos = txtApellidos.Text;
+
+
+                db.docentes.Add(mat);
+                db.SaveChanges();
+
+                //  Limpiar();
+                CargarDocentes();
+            }
+            catch (Exception ex)
+            {
+                Response.Write("<script>alert('Error: " + ex.Message + "');</script>");
+            }
+        }
+
+        protected void btnEliminar_Click(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

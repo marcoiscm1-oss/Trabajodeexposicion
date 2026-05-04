@@ -1,0 +1,86 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+namespace actividadu4
+{
+    public partial class _Default : Page
+    {
+        actividadu4Entities db = new actividadu4Entities();
+        protected void Page_Load(object sender, EventArgs e)
+        {
+
+        }
+        void CargarAlumnos()
+        {
+            var lista = db.alumnos.ToList();
+            gvAlumnos.DataSource = lista;
+            gvAlumnos.DataBind();
+        }
+
+        protected void btnGuardar_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                alumnos alu = new alumnos();
+
+                alu.numero_control = txtControl.Text;
+                alu.nombre = txtNombre.Text;
+                alu.apellidos = txtApellidos.Text;
+
+                if (!string.IsNullOrEmpty(txtEdad.Text))
+                    alu.edad = int.Parse(txtEdad.Text);
+
+                alu.telefono = txtTelefono.Text;
+                alu.correo = txtCorreo.Text;
+                alu.domicilio = txtDomicilio.Text;
+
+                db.alumnos.Add(alu);
+                db.SaveChanges();
+
+                //  Limpiar();
+                CargarAlumnos();
+            }
+            catch (Exception ex)
+            {
+                Response.Write("<script>alert('Error: " + ex.Message + "');</script>");
+            }
+
+        }
+
+        protected void btnActualizar_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if (gvAlumnos.SelectedIndex >= 0)
+                {
+                    int id = Convert.ToInt32(gvAlumnos.SelectedDataKey.Value);
+                    var mat = db.alumnos.FirstOrDefault(d => d.id_alumno == id);
+                    if (mat != null)
+                    {
+                        mat.nombre = txtNombre.Text;
+                        mat.apellidos = txtApellidos.Text;
+                        mat.edad = int.Parse(txtEdad.Text);
+                        mat.telefono = txtTelefono.Text;
+                        mat.correo = txtCorreo.Text;
+                        mat.domicilio = txtDomicilio.Text; db.alumnos.Add(mat);
+
+                        db.SaveChanges();
+                        CargarAlumnos();
+                    }
+                }
+                else
+                {
+                    Response.Write("<script>alert('Seleccione un docente para actualizar.');</script>");
+                }
+            }
+            catch (Exception ex)
+            {
+                Response.Write("<script>alert('Error: " + ex.Message + "');</script>");
+            }
+        }
+    }
+}
